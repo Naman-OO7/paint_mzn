@@ -1,0 +1,216 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Cabin', Arial, Helvetica, sans-serif;
+  }
+}
+
+.font-nav {
+  font-family: 'Lato', Arial, Helvetica, sans-serif;
+}
+
+.font-heading {
+  font-family: 'Playfair Display', Georgia, 'Cabin', serif;
+}
+
+.font-luxury {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+/* Royal Green & Gold Palette Custom Utilities */
+:root {
+  --royal-green-950: #051a13;
+  --royal-green-900: #07261c;
+  --royal-green-850: #0b2e23;
+  --royal-green-800: #0f382c;
+  --royal-green-700: #14493a;
+  --royal-green-600: #1b5e4b;
+  --royal-green-500: #237861;
+  --royal-gold-600: #b08d46;
+  --royal-gold-500: #c5a059;
+  --royal-gold-400: #d4af37;
+  --royal-gold-300: #e5c57a;
+  --royal-gold-200: #f3e5ab;
+  --royal-cream: #faf7f2;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Shimmer animation */
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+.animate-shimmer {
+  animation: shimmer 2s infinite;
+}
+
+/* Liquid Glass / VisionOS Frosted Acrylic UI Styles (Matching Image 2) */
+.glass-pill-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.82) 0%, rgba(234, 243, 253, 0.65) 100%);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 
+    inset 0 1.5px 2px 0 rgba(255, 255, 255, 0.95),
+    inset 0 -1.5px 2px 0 rgba(160, 185, 215, 0.22),
+    0 8px 20px -4px rgba(115, 140, 175, 0.2),
+    0 2px 6px 0 rgba(0, 0, 0, 0.03);
+  color: #0f172a;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  padding: 0.72rem 1.85rem;
+  font-size: 0.95rem;
+  line-height: 1.25rem;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  cursor: pointer;
+  user-select: none;
+  min-width: 170px;
+  text-align: center;
+}
+
+.glass-pill-btn:hover {
+  background: linear-gradient(180deg, rgba(206, 227, 250, 0.92) 0%, rgba(175, 206, 240, 0.82) 100%);
+  border-color: #ffffff;
+  box-shadow: 
+    inset 0 1.5px 2.5px 0 rgba(255, 255, 255, 1),
+    inset 0 -1.5px 2px 0 rgba(130, 168, 212, 0.35),
+    0 12px 28px -4px rgba(105, 142, 185, 0.32),
+    0 4px 10px 0 rgba(0, 0, 0, 0.05);
+  transform: translateY(-2px);
+  color: #000000;
+}
+
+.glass-pill-btn:active {
+  transform: translateY(0.5px) scale(0.985);
+  box-shadow: 
+    inset 0 1px 1.5px 0 rgba(255, 255, 255, 0.8),
+    0 4px 12px -2px rgba(115, 140, 175, 0.2);
+}
+
+/* Translucent Ice-Blue Frosted Capsule (Exact "Continue" / "Today" style from Image 2) */
+.glass-pill-btn-blue {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background: linear-gradient(180deg, rgba(198, 222, 248, 0.88) 0%, rgba(165, 198, 235, 0.74) 100%);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.88);
+  box-shadow: 
+    inset 0 1.5px 2px 0 rgba(255, 255, 255, 0.95),
+    inset 0 -1.5px 2px 0 rgba(125, 160, 205, 0.32),
+    0 10px 24px -4px rgba(120, 155, 195, 0.3),
+    0 2px 6px 0 rgba(0, 0, 0, 0.04);
+  color: #0f172a;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  padding: 0.72rem 1.85rem;
+  font-size: 0.95rem;
+  line-height: 1.25rem;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  cursor: pointer;
+  user-select: none;
+  min-width: 170px;
+  text-align: center;
+}
+
+.glass-pill-btn-blue:hover {
+  background: linear-gradient(180deg, rgba(182, 212, 244, 0.96) 0%, rgba(148, 188, 230, 0.88) 100%);
+  border-color: #ffffff;
+  box-shadow: 
+    inset 0 1.5px 2.5px 0 rgba(255, 255, 255, 1),
+    0 14px 30px -4px rgba(110, 145, 190, 0.38),
+    0 4px 10px 0 rgba(0, 0, 0, 0.06);
+  transform: translateY(-2px);
+  color: #000000;
+}
+
+/* Glass Studio Container Card */
+.glass-panel-card {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.72) 0%, rgba(245, 248, 252, 0.52) 100%);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 
+    0 20px 40px -15px rgba(130, 155, 185, 0.15),
+    0 1px 3px 0 rgba(0, 0, 0, 0.02),
+    inset 0 1px 2px 0 rgba(255, 255, 255, 0.85);
+}
+
+/* Liquid Acrylic Frosted Glass Button (Exact Image 2 Reference) */
+.liquid-glass-pill {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.78) 0%, rgba(235, 244, 255, 0.6) 100%);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1.5px solid rgba(255, 255, 255, 0.92);
+  box-shadow: 
+    inset 0 2px 3px 0 rgba(255, 255, 255, 0.95),
+    inset 0 -2px 3px 0 rgba(150, 180, 220, 0.28),
+    0 10px 26px -4px rgba(0, 0, 0, 0.12),
+    0 3px 8px 0 rgba(0, 0, 0, 0.04);
+  color: #0f172a;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  padding: 1.05rem 2.2rem;
+  font-size: 1.05rem;
+  line-height: 1.35rem;
+  transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+  cursor: pointer;
+  user-select: none;
+  text-align: center;
+  text-decoration: none;
+}
+
+.liquid-glass-pill:hover {
+  background: linear-gradient(180deg, #cde4fc 0%, #a9d0f9 100%);
+  border-color: #ffffff;
+  box-shadow: 
+    inset 0 1.5px 2.5px 0 rgba(255, 255, 255, 1),
+    inset 0 -1.5px 2px 0 rgba(115, 160, 220, 0.35),
+    0 14px 32px -4px rgba(105, 160, 225, 0.45),
+    0 4px 10px 0 rgba(0, 0, 0, 0.04);
+  transform: translateY(-2.5px) scale(1.02);
+  color: #000000;
+}
+
+.liquid-glass-pill:active {
+  transform: translateY(0.5px) scale(0.985);
+  box-shadow: 
+    inset 0 1px 2px 0 rgba(255, 255, 255, 0.8),
+    0 6px 16px -2px rgba(0, 0, 0, 0.1);
+}
+
+
+

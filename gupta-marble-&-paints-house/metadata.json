@@ -1,0 +1,6 @@
+{
+  "name": "Gupta Marble & Paints House",
+  "description": "Muzaffarnagar's premier destination for decorative & industrial paints, Asian Paints, Berger, Jotun, waterproofing solutions, wood finishes, and 3D color studio visualization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
